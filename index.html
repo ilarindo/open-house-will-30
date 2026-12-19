@@ -142,7 +142,7 @@
                         <p class="text-[10px] font-bold uppercase tracking-widest text-terracotta">Onde vai ser</p>
                         <h2 class="font-serif font-bold text-lg text-navy leading-snug">Edifício Praia de Castelhanos</h2>
                         <p class="text-xs text-navy/80 leading-relaxed mt-1">
-                            R. Dr. Euclides Vieira, 647, <strong>Apartamento 21</strong><br>
+                            R. Dr. Euclides Vieira, 647<br>
                             Parque São Quirino • 13088-280
                         </p>
                     </div>
@@ -286,7 +286,7 @@
                     <span class="text-2xl">🥂</span>
                     <h2 class="font-serif text-xl font-bold text-navy mt-1">Confirme sua Presença</h2>
                     <p class="text-xs text-navy/70 mt-1">
-                        Dia <strong>30/01/2027 às 15h</strong> • Apartamento 21
+                        Dia <strong>30/01/2027 às 15h</strong>
                     </p>
                 </div>
 
@@ -387,7 +387,7 @@
            2) COPIAR ENDEREÇO
         ========================================================= */
         async function copyAddress() {
-            const address = 'R. Dr. Euclides Vieira, 647, Apartamento 21 - Edifício Praia de Castelhanos, Parque São Quirino, 13088-280';
+            const address = 'R. Dr. Euclides Vieira, 647 - Edifício Praia de Castelhanos, Parque São Quirino, 13088-280';
             let ok = false;
             try {
                 await navigator.clipboard.writeText(address);
@@ -565,9 +565,9 @@
         ========================================================= */
         const quizData = [
             {
-                q: 'Qual é o número do apartamento do Will?',
-                opts: ['Apartamento 12', 'Apartamento 21', 'Apartamento 42'],
-                ans: 1
+                q: 'Qual é o nome do edifício do Will?',
+                opts: ['Edifício Praia de Castelhanos', 'Edifício Praia Grande', 'Edifício Castelinho'],
+                ans: 0
             },
             {
                 q: 'Qual é a regra número 1 do Open House?',
